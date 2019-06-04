@@ -15,49 +15,6 @@ Now we will find the similarity between items.
 
 Now, as we have the similarity between each movie and the ratings, predictions are made and based on those predictions, similar movies are recommended. Let us understand it with an example.
 
-<tbody>
-<tr>
-<td>User/Movie</td>
-<td>x1</td>
-<td>x2</td>
-<td>x3</td>
-<td>x4</td>
-<td>x5</td>
-</tr>
-<tr>
-<td style="text-align: center;">A</td>
-<td>4</td>
-<td>1</td>
-<td>2</td>
-<td>4</td>
-<td>4</td>
-</tr>
-<tr>
-<td style="text-align: center;">B</td>
-<td>2</td>
-<td>4</td>
-<td>4</td>
-<td>2</td>
-<td>1</td>
-</tr>
-<tr>
-<td style="text-align: center;">C</td>
-<td>–</td>
-<td>1</td>
-<td>–</td>
-<td>3</td>
-<td>4</td>
-</tr>
-<tr>
-<td>Mean Item Rating</td>
-<td>3</td>
-<td>2</td>
-<td>3</td>
-<td>3</td>
-<td>3</td>
-</tr>
-</tbody>
-
 Here the mean item rating is the average of all the ratings given to a particular item (compare it with the table we saw in user-user filtering). Instead of finding the user-user similarity as we saw earlier, we find the item-item similarity.
 
 To do this, first we need to find such users who have rated those items and based on the ratings, similarity between the items is calculated. Let us find the similarity between movies (x1, x4) and (x1, x5). Common users who have rated movies x1 and x4 are A and B while the users who have rated movies x1 and x5 are also A and B.
